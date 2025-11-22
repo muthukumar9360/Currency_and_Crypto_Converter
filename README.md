@@ -20,18 +20,6 @@ Designed with a sleek, glassmorphism UI, **UniversalExchange** is fully responsi
 
 ---
 
-## Screenshots 🖼️
-
-*(You can add your own screenshots here for GitHub preview.)*
-
----
-
-## Live Demo 🚀
-
-*(Optional: Add your GitHub Pages or live deployment link here.)*
-
----
-
 ## Getting Started 🛠️
 
 ### Prerequisites
@@ -105,13 +93,7 @@ Contributions are welcome!
 
 ---
 
-## License 📝
-
-This project is licensed under the MIT License.  
-
----
-
 ## Author 👨🌿
 
-**Your Name** – [GitHub Profile](https://github.com/yourusername)
+**muthukumar9360** – [GitHub Profile](https://github.com/muthukumar9360)
 
