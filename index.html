@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universal Converter</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+</head>
+
+<body>
+  <div class="app">
+    <h1>💱 Universal Converter</h1>
+
+    <!-- Mode Switch -->
+    <div class="tabs">
+      <button id="tab-currency" class="active">Currency</button>
+      <button id="tab-crypto">Crypto</button>
+    </div>
+
+    <!-- Main Card -->
+    <div class="card">
+
+      <div class="amount-box">
+        <label style="color: white;">Enter Amount : </label>
+        <input type="number" id="amount" value="100" min="1" />
+      </div>
+
+      <!-- Currency Section -->
+      <div id="currency-section" class="section">
+
+        <div class="select-box">
+          <label style="color: white;">From : </label>
+          <div class="flag-select">
+            <img id="from-flag" src="https://flagsapi.com/IN/flat/64.png" />
+            <select id="from-currency"></select>
+          </div>
+        </div>
+
+        <button id="swap-currency" class="swap-btn">
+          <i class="fa-solid fa-right-left"></i>
+        </button>
+
+        <div class="select-box">
+          <label style="color: white;">To : </label>
+          <div class="flag-select">
+            <img id="to-flag" src="https://flagsapi.com/US/flat/64.png" />
+            <select id="to-currency"></select>
+          </div>
+        </div>
+
+        <button id="convert-currency" class="convert-btn">Convert</button>
+        <button id="top5-currency" class="top-btn">Show Top 5</button>
+
+        <p class="result" id="currency-result"></p>
+        <ul id="currency-top5"></ul>
+      </div>
+
+      <!-- Crypto Section -->
+      <div id="crypto-section" class="section hidden">
+
+        <div class="select-box">
+          <label style="color: white;">From : </label>
+          <select id="from-crypto"></select>
+        </div>
+
+        <button id="swap-crypto" class="swap-btn">
+          <i class="fa-solid fa-right-left"></i>
+        </button>
+
+        <div class="select-box">
+          <label style="color: white;">To :</label>
+          <select id="to-crypto"></select>
+        </div>
+
+        <button id="convert-crypto" class="convert-btn">Convert</button>
+        <p class="result" id="crypto-result"></p>
+      </div>
+
+      <p class="updated" id="updated-time"></p>
+    </div>
+  </div>
+
+  <script src="CountryCodes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

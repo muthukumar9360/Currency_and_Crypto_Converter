@@ -1,0 +1,223 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+/* Background */
+body {
+  background: linear-gradient(135deg, #120d31, #2f006b, #8300ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* App Title */
+.app h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #fff;
+  font-size: 2.2rem;
+  letter-spacing: 1.5px;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.45);
+}
+
+/* Main Card */
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  padding: 2.2rem;
+  width: 420px;
+  border-radius: 25px;
+  box-shadow: 0px 8px 40px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tabs Section */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.3rem;
+}
+
+.tabs button {
+  padding: 0.7rem 1.3rem;
+  border: none;
+  background: rgba(255, 255, 255, 0.22);
+  cursor: pointer;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  transition: 0.35s ease;
+}
+
+.tabs button:hover {
+  background: rgba(255, 255, 255, 0.38);
+  transform: translateY(-2px);
+}
+
+.tabs .active {
+  background: #ff006e;
+  box-shadow: 0px 0px 14px rgba(255, 0, 110, 0.8);
+}
+
+/* Amount Input */
+.amount-box input {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+  margin-top: 6px;
+  border-radius: 12px;
+  outline: none;
+  border: 2px solid transparent;
+  background: rgba(255, 255, 255, 0.22);
+  color: white;
+  transition: 0.3s;
+}
+
+.amount-box input:focus {
+  border-color: #ff006e;
+  background: rgba(255, 255, 255, 0.32);
+}
+
+/* Sections */
+.section {
+  margin-top: 1.4rem;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Dropdown Box */
+.select-box {
+  margin: 1rem 0;
+}
+
+.flag-select {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 14px;
+  padding: 0.6rem;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.flag-select img {
+  width: 36px;
+  filter: drop-shadow(0px 0px 5px rgba(255,255,255,0.3));
+}
+
+select {
+  width: 100%;
+  border: none;
+  font-size: 1.1rem;
+  background: none;
+  outline: none;
+  color: white;
+  cursor: pointer;
+}
+
+option {
+  background: #1a0933;
+  color: white;
+}
+
+/* Buttons */
+.convert-btn,
+.top-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff006e, #ff4f9f);
+  border: none;
+  color: white;
+  border-radius: 14px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: 0.3s ease;
+}
+
+.convert-btn:hover,
+.top-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0px 0px 18px rgba(255, 0, 110, 0.8);
+}
+
+/* Swap Button */
+.swap-btn {
+  background: rgba(255, 255, 255, 0.22);
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 12px auto;
+  display: block;
+  font-size: 1.1rem;
+  transition: 0.3s ease;
+}
+
+.swap-btn:hover {
+  background: #ff006e;
+  box-shadow: 0px 0px 15px rgba(255, 0, 110, 0.7);
+  transform: rotate(180deg);
+}
+
+/* Result */
+.result {
+  margin-top: 1.2rem;
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0px 0px 10px rgba(255,255,255,0.42);
+}
+
+/* Top 5 List */
+#currency-top5 li {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #fff;
+  list-style: none;
+  backdrop-filter: blur(12px);
+  transition: 0.3s;
+}
+
+#currency-top5 li:hover {
+  background: rgba(255, 255, 255, 0.45);
+  transform: translateX(5px);
+}
+
+/* Last Updated */
+.updated {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Mobile Responsive */
+@media (max-width: 450px) {
+  .card {
+    width: 92%;
+    padding: 1.5rem;
+  }
+}
